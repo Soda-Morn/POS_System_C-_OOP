@@ -1,0 +1,9 @@
+D:\Coding-Practice\CSharp\MartPOS\MartPOS\bin\Debug\Images\README.txt
+D:\Coding-Practice\CSharp\MartPOS\MartPOS\bin\Debug\MartPOS.exe.config
+D:\Coding-Practice\CSharp\MartPOS\MartPOS\bin\Debug\MartPOS.exe
+D:\Coding-Practice\CSharp\MartPOS\MartPOS\bin\Debug\MartPOS.pdb
+D:\Coding-Practice\CSharp\MartPOS\MartPOS\obj\Debug\MartPOS.csproj.AssemblyReference.cache
+D:\Coding-Practice\CSharp\MartPOS\MartPOS\obj\Debug\MartPOS.csproj.CoreCompileInputs.cache
+D:\Coding-Practice\CSharp\MartPOS\MartPOS\obj\Debug\MartPOS.exe
+D:\Coding-Practice\CSharp\MartPOS\MartPOS\obj\Debug\MartPOS.pdb
+D:\Coding-Practice\CSharp\MartPOS\MartPOS\bin\Debug\AnajakMart.accdb
